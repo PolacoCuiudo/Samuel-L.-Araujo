@@ -1,0 +1,82 @@
+HTML
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inclusão Digital - Landing Page Acessível</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="accessibility-bar" role="complementary" aria-label="Controles de acessibilidade">
+        <button id="btn-contrast" aria-pressed="false">Ativar Alto Contraste</button>
+        <button id="btn-increase-font" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button id="btn-decrease-font" aria-label="Diminuir tamanho da fonte">A-</button>
+    </div>
+
+    <header role="banner">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="Inclusão Digital Home">IncluaTech</a>
+            <nav role="navigation" aria-label="Menu principal">
+                <ul class="nav-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#recursos">Recursos</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main role="main" id="main-content">
+        <section class="hero-section" aria-labelledby="hero-title">
+            <div class="container hero-container scroll-reveal">
+                <h1 id="hero-title">Web para Todos: A Revolução da Acessibilidade</h1>
+                <p>Crie experiências digitais inclusivas, melhore o SEO do seu site e alcance um público muito maior seguindo as diretrizes de UX e WCAG.</p>
+                <a href="#recursos" class="btn-primary">Saiba Mais</a>
+            </div>
+        </section>
+
+        <section id="recursos" class="resources-section" aria-labelledby="resources-title">
+            <div class="container scroll-reveal">
+                <h2 id="resources-title">Por que focar em Acessibilidade?</h2>
+                <div id="grid-recursos" class="grid-container"></div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="carousel-section" aria-labelledby="carousel-title">
+            <div class="container scroll-reveal">
+                <h2 id="carousel-title">O que dizem os Especialistas</h2>
+                
+                <div class="carousel" role="region" aria-roledescription="carrossel" aria-label="Depoimentos de clientes">
+                    <div class="carousel-inner" id="carousel-inner">
+                        </div>
+                    
+                    <div class="carousel-controls">
+                        <button id="prev-slide" class="btn-carousel" aria-label="Slide anterior">Anterior</button>
+                        <button id="next-slide" class="btn-carousel" aria-label="Próximo slide">Próximo</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq-section" aria-labelledby="faq-title">
+            <div class="container scroll-reveal">
+                <h2 id="faq-title">Perguntas Frequentes</h2>
+                <div id="accordion-faq" class="accordion-container">
+                    </div>
+            </div>
+        </section>
+    </main>
+
+    <footer role="contentinfo">
+        <div class="container footer-container">
+            <p>&copy; 2026 IncluaTech. Desenvolvido com foco em UX e Acessibilidade Universal.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
